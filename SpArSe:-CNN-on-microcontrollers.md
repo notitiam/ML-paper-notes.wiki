@@ -1,0 +1,13 @@
+- pareto optimality
+- depthwise separable convolutions
+- downsampled convolution
+- L0 Norm
+- Neural Network Pruning
+  - Unstructured pruning 
+    - Sparse Variational Dropout (SpVD)
+  - Structured pruning (channel pruning)
+    - Bayesian Compression
+- Multi Objective Bayesian Optimization
+  - Random Scalarization
+- Morphism (morph of a set)
+ 
